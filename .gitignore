@@ -1,0 +1,32 @@
+# ---- 构建产物 ----
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.o
+*.d
+*.su
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.axf
+
+# ---- IDE / 工具 ----
+.idea/
+.vscode/
+*.ioc.bak
+MXTmpFiles/
+*_save/
+.DS_Store
+Thumbs.db
+
+# ---- host 测试与 Python 缓存 ----
+tests/host/host_test.exe
+tests/host/host_stdout.log
+host_stdout.log
+__pycache__/
+*.pyc
